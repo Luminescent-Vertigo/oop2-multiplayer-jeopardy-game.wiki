@@ -1,4 +1,4 @@
-# Introduction
+# 1. Introduction
 
 This project is the implementation of a Multiplayer Jeopardy Game System developed for the Object-Oriented Programming II course.
 

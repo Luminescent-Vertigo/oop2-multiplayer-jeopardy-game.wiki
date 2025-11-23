@@ -2,7 +2,7 @@
 
 This Wiki was created to support the Multiplayer Jeopardy Game System Project developed by Kadie Bisnath, as the project for the Object-Oriented Programming II course.
 
-It consists of the following pages:
+This wiki documents the design, implementation, and testing of the OOP2 Multiplayer Jeopardy Game System:
 
 * Introduction (which includes an introduction to the project, the project scope
 * Getting started (how to run the project)

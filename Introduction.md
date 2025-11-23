@@ -1,11 +1,46 @@
 # 1. Introduction
 
-This project is the implementation of a Multiplayer Jeopardy Game System developed for the Object-Oriented Programming II course.
+##
+## 1.1 Project Overview
 
-The system simulates a simplified but fully functional version of the Jeopardy game show, where multiple players take turns selecting questions from different categories and point values, answer questions, and accumulate score over multiple rounds.
+The OOP2 Multiplayer Jeopardy Game is a Java-based, object-oriented implementation of a simplified Jeopardy-style trivia game. 
 
-The application has been designed using Object-Oriented Programming principles and good software engineering practices. 
+The system supports multiple players, manages turn rotation, tracks scores, and generates structured reports of gameplay.
 
-It supports loading question data from multiple file formats (CSV, JSON, and XML) through a common interface, performs strict data validation, tracks gameplay events, and generates detailed game reports in TXT, PDF, and DOCX formats.
+Questions are dynamically loaded from CSV, JSON, or XML file formats, allowing flexible content creation and future extension without changing the program logic.
 
-This project was completed individually.
+The application is built using strong object-oriented design principles, clear separation of concerns, and multiple design patterns to ensure modularity, maintainability, and scalability.
+
+This project was developed individually as part of the Object-Oriented Programming II (OOP2) course.
+
+##
+## 1.2 System Goals
+
+The primary goals of this system are:
+* To demonstrate strong object-oriented design (encapsulation, abstraction, modularity)
+* To support dynamic loading of questions from CSV, JSON, and XML formats
+* To apply relevant design patterns, including Factory and Strategy
+* To track complete gameplay history using a dedicated history model
+* To generate structured reports in TXT, PDF, and DOCX formats
+* To provide a reliable and fully testable system using JUnit testing
+* To maintain a clear and extensible project architecture
+
+## 
+## 1.3 System Scope
+
+### Included in scope
+
+* Turn-based multiplayer support (up to four players)
+* Category-based questions and values
+* Automatic player turn rotation
+* Score calculation and tracking
+* File-based question loading (CSV, JSON, XML)
+* Gameplay logging
+* Report generation (TXT, PDF, DOCX)
+* Comprehensive unit testing
+
+### Out of scope
+
+* Graphical User Interface (GUI)
+* Online multiplayer/network features
+* Database storage (all data is file-based)
